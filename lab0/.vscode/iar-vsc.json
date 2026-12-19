@@ -1,0 +1,8 @@
+{
+  "configs": {
+    "${workspaceFolder}\\main.ewp": "Debug"
+  },
+  "project": {
+    "path": "${workspaceFolder}\\main.ewp"
+  }
+}
