@@ -1,0 +1,180 @@
+###############################################################################
+#
+# IAR ELF Linker V9.50.2.385/W64 for ARM                  26/Dec/2026  10:26:28
+# Copyright 2007-2024 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Exe\main.out
+#    Map file     =
+#        C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\List\main.map
+#    Command line =
+#        -f
+#        C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Exe\main.out.rsp
+#        (C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Obj\main.o
+#        --no_out_extension -o
+#        C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Exe\main.out
+#        --redirect _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb
+#        --map
+#        C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\List\main.map
+#        --config E:\IAR\arm\config\generic_cortex.icf --semihosting --entry
+#        __iar_program_start --vfe --text_out locale --cpu=Cortex-M3
+#        --fpu=None) --dependencies=n
+#        C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Exe\main.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor        = *
+__CPP_Exceptions = Disabled
+__CPP_Language   = C++14
+__CPP_Library    = libc++
+__CPP_Runtime    = 1
+__SystemLibrary  = DLib
+__dlib_version   = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x7'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block PROC_STACK with size = 0, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'ffff] {
+          rw, block CSTACK, block PROC_STACK, block HEAP };
+
+No sections matched the following patterns:
+
+  rw  in "P2"
+
+
+  Section   Kind         Address  Aligment   Size  Object
+  -------   ----         -------  --------   ----  ------
+"A0":                                        0x40
+  .intvec   ro code          0x0         4   0x40  vector_table_M.o [3]
+                          - 0x40             0x40
+
+"P1":                                        0x6d
+  .text     ro code         0x40         4   0x1e  cmain.o [3]
+  .text     ro code         0x5e         2    0x4  low_level_init.o [2]
+  .text     ro code         0x62         2    0xa  main.o [1]
+  .text     ro code         0x6c         2    0x4  exit.o [2]
+  .text     ro code         0x70         4    0xa  cexit.o [3]
+  .text     ro code         0x7a         2    0x2  vectortrap_M.o [3]
+  .text     ro code         0x7c         4   0x14  exit.o [4]
+  .text     ro code         0x90         4   0x1c  cstartup_M.o [3]
+  .rodata   const           0xac              0x1  unwind_debug.o [4]
+                          - 0xad             0x6d
+
+"P2":                                       0x400
+  CSTACK             0x2000'0000         8  0x400  <Block>
+    CSTACK  uninit   0x2000'0000            0x400  <Block tail>
+                   - 0x2000'0400            0x400
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+         0xad     0x7'ffff  0x7'ff53
+  0x2000'0400  0x2000'ffff    0xfc00
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Obj: [1]
+    main.o                 10
+    -------------------------------------------
+    Total:                 10
+
+dl7M_tlf.a: [2]
+    exit.o                  4
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                  8
+
+rt7M_tl.a: [3]
+    cexit.o                10
+    cmain.o                30
+    cstartup_M.o           28
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    -------------------------------------------
+    Total:                134
+
+shb_l.a: [4]
+    exit.o                 20
+    unwind_debug.o                   1
+    -------------------------------------------
+    Total:                 20        1
+
+    Linker created                        1'024
+-----------------------------------------------
+    Grand Total:          172        1    1'024
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address  Size  Type      Object
+-----                       -------  ----  ----      ------
+?main                          0x41        Code  Gb  cmain.o [3]
+BusFault_Handler               0x7b        Code  Wk  vectortrap_M.o [3]
+CSTACK$$Base            0x2000'0000         --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'0400         --   Gb  - Linker created -
+DebugMon_Handler               0x7b        Code  Wk  vectortrap_M.o [3]
+HardFault_Handler              0x7b        Code  Wk  vectortrap_M.o [3]
+MemManage_Handler              0x7b        Code  Wk  vectortrap_M.o [3]
+NMI_Handler                    0x7b        Code  Wk  vectortrap_M.o [3]
+PendSV_Handler                 0x7b        Code  Wk  vectortrap_M.o [3]
+Region$$Table$$Base             0x0         --   Gb  - Linker created -
+Region$$Table$$Limit            0x0         --   Gb  - Linker created -
+SVC_Handler                    0x7b        Code  Wk  vectortrap_M.o [3]
+SysTick_Handler                0x7b        Code  Wk  vectortrap_M.o [3]
+UsageFault_Handler             0x7b        Code  Wk  vectortrap_M.o [3]
+__cmain                        0x41        Code  Gb  cmain.o [3]
+__exit                         0x7d  0x14  Code  Gb  exit.o [4]
+__iar_debug_exceptions         0xac   0x1  Data  Gb  unwind_debug.o [4]
+__iar_program_start            0x91        Code  Gb  cstartup_M.o [3]
+__low_level_init               0x5f   0x4  Code  Gb  low_level_init.o [2]
+__vector_table                  0x0        Data  Gb  vector_table_M.o [3]
+_call_main                     0x4d        Code  Gb  cmain.o [3]
+_exit                          0x71        Code  Gb  cexit.o [3]
+exit                           0x6d   0x4  Code  Gb  exit.o [2]
+main                           0x63   0xa  Code  Gb  main.o [1]
+
+
+[1] = C:\Users\ó\Desktop\work\Repository-name-for-labs\lab0\Debug\Obj
+[2] = dl7M_tlf.a
+[3] = rt7M_tl.a
+[4] = shb_l.a
+
+    172 bytes of readonly  code memory
+      1 byte  of readonly  data memory
+  1'024 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

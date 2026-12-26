@@ -1,0 +1,215 @@
+C:\Users\�\Desktop\work\Repository-name-for-labs\lab0\Debug\BrowseInfo\main.pbi: \
+  C:\Users\у\Desktop\work\Repository-name-for-labs\lab0\IModeManager.h \
+  C:\Users\у\Desktop\work\Repository-name-for-labs\lab0\ModeManager.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\unique.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\unique_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\transform.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\stable_sort.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\stable_partition.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\shuffle.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\shift_right.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\shift_left.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\set_union.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\set_symmetric_difference.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\set_intersection.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\set_difference.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\search_n.h \
+  E:\IAR\arm\inc\libcpp\__random\uniform_int_distribution.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\sample.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\rotate_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\reverse_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\replace_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\replace_copy_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\replace_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\replace.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\remove_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\remove_copy_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\remove_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\remove.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\push_heap.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\prev_permutation.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\partition_point.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\partition_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\partition.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\partial_sort_copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\pop_heap.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\sort_heap.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\partial_sort.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\sort.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\nth_element.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\none_of.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\reverse.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\next_permutation.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\mismatch.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\minmax_element.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\minmax.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\merge.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\max_element.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\max.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\sift_down.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\make_heap.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\lexicographical_compare.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\iter_swap.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\is_sorted_until.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\is_sorted.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\is_permutation.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\is_partitioned.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\is_heap_until.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\is_heap.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\swap_ranges.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\move_backward.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\rotate.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\move.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\min_element.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\min.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\inplace_merge.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\includes.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\generate.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\generate_n.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\for_each_n.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\for_each.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\find_if_not.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\find_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\find_first_of.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\find_end.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\find.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\fill.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\fill_n.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\upper_bound.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\equal_range.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\equal.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\count_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\count.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\copy_n.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\copy_if.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\copy_backward.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\unwrap_iter.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\copy.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\clamp.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\comp_ref_type.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\half_positive.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\lower_bound.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\binary_search.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\any_of.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\all_of.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\adjacent_find.h \
+  E:\IAR\arm\inc\libcpp\__functional\unary_negate.h \
+  E:\IAR\arm\inc\libcpp\__functional\ranges_operations.h \
+  E:\IAR\arm\inc\libcpp\__functional\pointer_to_unary_function.h \
+  E:\IAR\arm\inc\libcpp\__functional\pointer_to_binary_function.h \
+  E:\IAR\arm\inc\libcpp\__functional\not_fn.h \
+  E:\IAR\arm\inc\libcpp\__functional\mem_fun_ref.h \
+  E:\IAR\arm\inc\libcpp\__functional\mem_fn.h \
+  E:\IAR\arm\inc\libcpp\__functional\identity.h \
+  E:\IAR\arm\inc\libcpp\__memory\uninitialized_algorithms.h \
+  E:\IAR\arm\inc\libcpp\__memory\temporary_buffer.h \
+  E:\IAR\arm\inc\libcpp\__iterator\wrap_iter.h \
+  E:\IAR\arm\inc\libcpp\__iterator\size.h \
+  E:\IAR\arm\inc\libcpp\__iterator\reverse_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\reverse_access.h \
+  E:\IAR\arm\inc\libcpp\__iterator\projected.h \
+  E:\IAR\arm\inc\libcpp\__iterator\prev.h \
+  E:\IAR\arm\inc\libcpp\__iterator\ostream_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\ostreambuf_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\next.h \
+  E:\IAR\arm\inc\libcpp\__iterator\move_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\istream_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\istreambuf_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\insert_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\front_insert_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\erase_if_container.h \
+  E:\IAR\arm\inc\libcpp\__iterator\empty.h \
+  E:\IAR\arm\inc\libcpp\__iterator\distance.h \
+  E:\IAR\arm\inc\libcpp\__iterator\data.h \
+  E:\IAR\arm\inc\libcpp\__iterator\default_sentinel.h \
+  E:\IAR\arm\inc\libcpp\__iterator\counted_iterator.h \
+  E:\IAR\arm\inc\libcpp\__variant\monostate.h \
+  E:\IAR\arm\inc\libcpp\variant \
+  E:\IAR\arm\inc\libcpp\__utility\__decay_copy.h \
+  E:\IAR\arm\inc\libcpp\__ranges\enable_borrowed_range.h \
+  E:\IAR\arm\inc\libcpp\__ranges\access.h \
+  E:\IAR\arm\inc\libcpp\__iterator\iter_swap.h \
+  E:\IAR\arm\inc\libcpp\__iterator\common_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\back_insert_iterator.h \
+  E:\IAR\arm\inc\libcpp\__iterator\iter_move.h \
+  E:\IAR\arm\inc\libcpp\__iterator\concepts.h \
+  E:\IAR\arm\inc\libcpp\__function_like.h \
+  E:\IAR\arm\inc\libcpp\__iterator\advance.h \
+  E:\IAR\arm\inc\libcpp\__iterator\access.h \
+  E:\IAR\arm\inc\libcpp\iterator \
+  E:\IAR\arm\inc\libcpp\__memory\raw_storage_iterator.h \
+  E:\IAR\arm\inc\libcpp\__memory\pointer_safety.h \
+  E:\IAR\arm\inc\libcpp\memory E:\IAR\arm\inc\c\xatomic.h \
+  E:\IAR\arm\inc\libcpp\__functional\hash.h \
+  E:\IAR\arm\inc\libcpp\__memory\unique_ptr.h \
+  E:\IAR\arm\inc\libcpp\stdexcept \
+  E:\IAR\arm\inc\libcpp\__memory\allocator.h \
+  E:\IAR\arm\inc\libcpp\__memory\allocation_guard.h \
+  E:\IAR\arm\inc\libcpp\__memory\shared_ptr.h \
+  E:\IAR\arm\inc\libcpp\__memory\compressed_pair.h \
+  E:\IAR\arm\inc\libcpp\__memory\pointer_traits.h \
+  E:\IAR\arm\inc\libcpp\__memory\construct_at.h \
+  E:\IAR\arm\inc\libcpp\__memory\allocator_traits.h \
+  E:\IAR\arm\inc\libcpp\__functional\function.h \
+  E:\IAR\arm\inc\libcpp\__functional\default_searcher.h \
+  E:\IAR\arm\inc\libcpp\__functional\binder2nd.h \
+  E:\IAR\arm\inc\libcpp\__functional\binder1st.h \
+  E:\IAR\arm\inc\libcpp\__functional\bind.h E:\IAR\arm\inc\libcpp\tuple \
+  E:\IAR\arm\inc\libcpp\__functional\perfect_forward.h \
+  E:\IAR\arm\inc\libcpp\__functional\bind_front.h \
+  E:\IAR\arm\inc\libcpp\__functional\binary_negate.h \
+  E:\IAR\arm\inc\libcpp\__iterator\readable_traits.h \
+  E:\IAR\arm\inc\libcpp\initializer_list E:\IAR\arm\inc\libcpp\compare \
+  E:\IAR\arm\inc\libcpp\__utility\to_underlying.h \
+  E:\IAR\arm\inc\libcpp\__utility\swap.h \
+  E:\IAR\arm\inc\libcpp\__utility\rel_ops.h \
+  E:\IAR\arm\inc\libcpp\__utility\piecewise_construct.h \
+  E:\IAR\arm\inc\libcpp\__functional\unwrap_ref.h \
+  E:\IAR\arm\inc\libcpp\__utility\pair.h \
+  E:\IAR\arm\inc\libcpp\__utility\integer_sequence.h \
+  E:\IAR\arm\inc\libcpp\__utility\in_place.h \
+  E:\IAR\arm\inc\libcpp\__utility\exchange.h \
+  E:\IAR\arm\inc\libcpp\__utility\declval.h E:\IAR\arm\inc\libcpp\limits \
+  E:\IAR\arm\inc\libcpp\__utility\cmp.h \
+  E:\IAR\arm\inc\libcpp\__utility\move.h \
+  E:\IAR\arm\inc\libcpp\__utility\as_const.h \
+  E:\IAR\arm\inc\libcpp\utility E:\IAR\arm\inc\libcpp\stdint.h \
+  E:\IAR\arm\inc\libcpp\cstdint E:\IAR\arm\inc\libcpp\typeinfo \
+  E:\IAR\arm\inc\libcpp\new E:\IAR\arm\inc\libcpp\stdlib.h \
+  E:\IAR\arm\inc\libcpp\cstdlib E:\IAR\arm\inc\libcpp\__availability \
+  E:\IAR\arm\inc\libcpp\exception \
+  E:\IAR\arm\inc\libcpp\__memory\uses_allocator.h \
+  E:\IAR\arm\inc\libcpp\__memory\allocator_arg_t.h \
+  E:\IAR\arm\inc\libcpp\__memory\addressof.h \
+  E:\IAR\arm\inc\libcpp\__functional\reference_wrapper.h \
+  E:\IAR\arm\inc\libcpp\__functional\operations.h \
+  E:\IAR\arm\inc\libcpp\__functional_base \
+  E:\IAR\arm\inc\libcpp\__utility\forward.h \
+  E:\IAR\arm\inc\libcpp\__functional\unary_function.h \
+  E:\IAR\arm\inc\libcpp\__functional\binary_function.h \
+  E:\IAR\arm\inc\libcpp\__functional\weak_result_type.h \
+  E:\IAR\arm\inc\libcpp\__functional\invoke.h \
+  E:\IAR\arm\inc\libcpp\concepts \
+  E:\IAR\arm\inc\libcpp\__iterator\incrementable_traits.h \
+  E:\IAR\arm\inc\libcpp\__iterator\iterator_traits.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\comp.h \
+  E:\IAR\arm\inc\libcpp\__algorithm\search.h \
+  E:\IAR\arm\inc\libcpp\functional E:\IAR\arm\inc\libcpp\string.h \
+  E:\IAR\arm\inc\libcpp\cstring E:\IAR\arm\inc\libcpp\__bits \
+  E:\IAR\arm\inc\libcpp\algorithm E:\IAR\arm\inc\libcpp\type_traits \
+  E:\IAR\arm\inc\libcpp\version E:\IAR\arm\inc\libcpp\cstddef \
+  E:\IAR\arm\inc\libcpp\__tuple E:\IAR\arm\inc\libcpp\stddef.h \
+  E:\IAR\arm\inc\libcpp\wchar.h E:\IAR\arm\inc\libcpp\iosfwd \
+  E:\IAR\arm\inc\libcpp\__debug E:\IAR\arm\inc\libcpp\__config_site \
+  E:\IAR\arm\inc\libcpp\__config E:\IAR\arm\inc\libcpp\array \
+  E:\IAR\arm\inc\libcpp\__support\iar\raise.h E:\IAR\arm\inc\c\stddef.h \
+  E:\IAR\arm\inc\c\ycheck.h E:\IAR\arm\inc\c\yvals.h \
+  E:\IAR\arm\inc\c\DLib_Defaults.h E:\IAR\arm\inc\c\DLib_Config_Full.h \
+  E:\IAR\arm\inc\c\DLib_Product.h E:\IAR\arm\inc\c\ysizet.h \
+  E:\IAR\arm\inc\libcpp\__nullptr E:\IAR\arm\inc\c\wchar.h \
+  E:\IAR\arm\inc\libcpp\__undef_macros E:\IAR\arm\inc\c\string.h \
+  E:\IAR\arm\inc\c\DLib_Product_string.h E:\IAR\arm\inc\c\stdlib.h \
+  E:\IAR\arm\inc\c\DLib_Product_stdlib.h E:\IAR\arm\inc\c\xmemnew \
+  E:\IAR\arm\inc\c\stdint.h \
+  C:\Users\у\Desktop\work\Repository-name-for-labs\lab0\main.cpp
